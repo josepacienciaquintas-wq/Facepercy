@@ -1,0 +1,35 @@
+
+{
+  "id": "com.facepercy.app.v1",
+  "short_name": "Facepercy",
+  "name": "Facepercy Social App",
+  "description": "A rede social inteligente do José Paciência Quintas",
+  "icons": [
+    {
+      "src": "https://api.dicebear.com/7.x/avataaars/png?seed=Facepercy&backgroundColor=6366f1",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://api.dicebear.com/7.x/avataaars/png?seed=Facepercy&backgroundColor=6366f1",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://api.dicebear.com/7.x/avataaars/png?seed=Facepercy&backgroundColor=6366f1",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#6366f1",
+  "background_color": "#ffffff",
+  "prefer_related_applications": false,
+  "categories": ["social"]
+}

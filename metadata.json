@@ -1,0 +1,8 @@
+{
+  "name": "Facepercy",
+  "description": "A modern social media platform for sharing moments, with AI-powered interactions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
